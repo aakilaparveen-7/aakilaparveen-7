@@ -1,54 +1,66 @@
- # Hi, I'm Aakila Parveen! 👋
+ div align="center">
 
-### Aspiring NLP Developer | AI & ML Enthusiast 🧠
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD6E8,50:E6D5FF,100:D5F5E3&height=200&section=header&text=Aakila%20Parveen&fontSize=48&fontColor=55415C&animation=fadeIn&fontAlignY=38&desc=Aspiring%20AI%20%26%20NLP%20Engineer&descAlignY=60&descSize=18"/>
 
-I'm an Information Technology student passionate about Artificial Intelligence, Machine Learning, and Natural Language Processing.
+<h2> Hello World! 👋 I'm Aakila </h2>
 
-Currently pursuing an AI & ML Internship, strengthening my programming skills and exploring intelligent technologies.
+<p>
+  <b>B.Tech Information Technology Student</b><br/>
+  Aspiring AI/ML & Natural Language Processing Engineer
+</p>
+
+</div>
 
 ---
 
-## 👩‍💻 About Me
+### 🌷 About Me
 
-- 🎓 Information Technology Student
-- 🤖 Exploring Artificial Intelligence and Machine Learning
-- 🧠 Aspiring Natural Language Processing Developer
-- 💻 Learning Python, C and Java
-- 📚 Interested in language technologies
-- 🚀 Passionate about continuous learning
+- 🎓 Second-year B.Tech IT student
+- 🤖 Passionate about Artificial Intelligence and NLP
+- 💻 Learning programming and building my technical skills
+- 🌱 Exploring Python, Machine Learning and Natural Language Processing
+- 🚀 Working towards becoming a skilled AI/ML Engineer
+- ✨ Believe in continuous learning and improvement
 
-## 🛠️ Technical Skills
+### 💻 My Tech Stack
 
-### Programming Languages
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,java,git,github&theme=light"/>
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-### Areas of Interest
-
-![AI](https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge)
-![ML](https://img.shields.io/badge/Machine_Learning-008080?style=for-the-badge)
-![NLP](https://img.shields.io/badge/NLP-FF69B4?style=for-the-badge)
-
-## 🌱 Currently Learning
+### 📚 Currently Learning
 
 - Python Programming
-- Machine Learning Fundamentals
-- AI Concepts
+- Artificial Intelligence & Machine Learning
 - Natural Language Processing
-- Data Structures and problem solving 
+- Data Structures and Algorithms
 
-## 🎯 Career Goal
+### 🎯 My Goals
 
-To become a skilled NLP Developer and build meaningful AI-powered applications.
+- Build real-world technical projects
+- Strengthen my programming fundamentals
+- Develop practical AI/ML skills
+- Contribute to open-source projects
+- Become a successful technology professional
 
-## 📊 GitHub Statistics
+### 🌸 My Learning Philosophy
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aakilaparveen-7&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aakilaparveen-7&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <i>"Little progress every day adds up to big results."</i>
+</p>
 
 ---
 
-### ✨ Learning Today. Building Tomorrow.
+### 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://github.com/aakilaparveen-7">
+    <img src="https://img.shields.io/badge/GitHub-Profile-E6D5FF?style=for-the-badge&logo=github&logoColor=55415C"/>
+  </a>
+</p>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D5F5E3,50:E6D5FF,100:FFD6E8&height=100&section=footer"/>
+
+</div>
